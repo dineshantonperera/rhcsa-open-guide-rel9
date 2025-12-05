@@ -40,3 +40,5 @@ After finishing this guide, review the checklist and make sure to check off ever
 Support
 If you like this guide, you can support it through GitHub.
 
+https://rbong.github.io/rhcsa-open-guide/?utm_source=chatgpt.com
+
